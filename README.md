@@ -1,2 +1,4 @@
 # schema_computer-systems
-Schema for laboratory work number 3, computer-systems, ITMO
+Схема для лабораторной работы номер 3 по архитектуре компьютера\
+Вариант m68k | harv | pipeline_2\
+![схема](schema_m68k_pipeline_2.jpg)
